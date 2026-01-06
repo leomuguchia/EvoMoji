@@ -22,7 +22,8 @@
       },
       "edgeToEdgeEnabled": false,
       "predictiveBackGestureEnabled": false,
-      "versionCode": 1
+      "versionCode": 1,
+      "package": "com.leomuguchia.evomoji"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -33,10 +34,16 @@
         {
           "android": {
             "enableProguardInReleaseBuilds": true,
-            "enableShrinkResourcesInReleaseBuilds": true
+            "enableShrinkResourcesInReleaseBuilds": true,
+            "enableMinifyInReleaseBuilds": true
           }
         }
       ]
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ffcf06e8-6d1e-4780-bd54-e030bedaa1bd"
+      }
+    }
   }
 }
