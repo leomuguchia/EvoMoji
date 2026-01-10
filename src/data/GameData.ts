@@ -18,6 +18,14 @@ export const EMOJIS: Record<string, {
   stone: { id: 'stone', symbol: '🪨', name: 'Stone', isBase: true, category: 'elements' },
   metal: { id: 'metal', symbol: '⚙️', name: 'Metal', isBase: true, category: 'elements' },
   energy: { id: 'energy', symbol: '⚡', name: 'Energy', isBase: true, category: 'elements' },
+  gas: { id: 'gas', symbol: '💨', name: 'Gas', isBase: true, category: 'elements' },
+  oil: { id: 'oil', symbol: '🛢️', name: 'Oil', isBase: true, category: 'elements' },
+  acid: { id: 'acid', symbol: '🧪', name: 'Acid', isBase: true, category: 'elements' },
+  gravity: { id: 'gravity', symbol: '⬇️', name: 'Gravity', isBase: true, category: 'elements' },
+  electricity: { id: 'electricity', symbol: '⚡', name: 'Electricity', isBase: true, category: 'elements' },
+  chemistry: { id: 'chemistry', symbol: '🧪', name: 'Chemistry', isBase: true, category: 'elements' },
+  alchemy: { id: 'alchemy', symbol: '⚗️', name: 'Alchemy', isBase: true, category: 'elements' },
+  magic: { id: 'magic', symbol: '✨', name: 'Magic', isBase: true, category: 'elements' },
   
   // ===== SEEDS & PLANTS =====
   seed: { id: 'seed', symbol: '🌱', name: 'Seed', isBase: true, category: 'plants' },
@@ -30,6 +38,7 @@ export const EMOJIS: Record<string, {
   mushroom: { id: 'mushroom', symbol: '🍄', name: 'Mushroom', isBase: false, category: 'plants' },
   fern: { id: 'fern', symbol: '🌿', name: 'Fern', isBase: false, category: 'plants' },
   vine: { id: 'vine', symbol: '🌿', name: 'Vine', isBase: false, category: 'plants' },
+  tomato: { id: 'tomato', symbol: '🍅', name: 'Tomato', isBase: false, category: 'plants' },
   
   // ===== WEATHER & NATURE =====
   rainbow: { id: 'rainbow', symbol: '🌈', name: 'Rainbow', isBase: false, category: 'weather' },
@@ -59,37 +68,105 @@ export const EMOJIS: Record<string, {
   rubber: { id: 'rubber', symbol: '🛞', name: 'Rubber', isBase: false, category: 'materials' },
   leather: { id: 'leather', symbol: '👢', name: 'Leather', isBase: false, category: 'materials' },
   fabric: { id: 'fabric', symbol: '👕', name: 'Fabric', isBase: false, category: 'materials' },
-  wool: { id: 'wool', symbol: '🐑', name: 'Wool', isBase: false, category: 'materials' },
+  wool: { id: 'wool', symbol: '🧶', name: 'Wool', isBase: false, category: 'materials' },
+  tools: { id: 'tools', symbol: '🛠️', name: 'Tools', isBase: false, category: 'materials' },
+  plow: { id: 'plow', symbol: '🔨', name: 'Plow', isBase: false, category: 'materials' },
+  cargo: { id: 'cargo', symbol: '📦', name: 'Cargo', isBase: false, category: 'materials' },
+  seats: { id: 'seats', symbol: '💺', name: 'Seats', isBase: false, category: 'materials' },
+  wings: { id: 'wings', symbol: '🪽', name: 'Wings', isBase: false, category: 'materials' },
+  cockpit: { id: 'cockpit', symbol: '✈️', name: 'Cockpit', isBase: false, category: 'materials' },
+  sail: { id: 'sail', symbol: '⛵', name: 'Sail', isBase: false, category: 'materials' },
+  rudder: { id: 'rudder', symbol: '🚢', name: 'Rudder', isBase: false, category: 'materials' },
+  oars: { id: 'oars', symbol: '🛶', name: 'Oars', isBase: false, category: 'materials' },
+  ladder: { id: 'ladder', symbol: '🪜', name: 'Ladder', isBase: false, category: 'materials' },
+  canvas: { id: 'canvas', symbol: '🎨', name: 'Canvas', isBase: false, category: 'materials' },
+  paint: { id: 'paint', symbol: '🎨', name: 'Paint', isBase: false, category: 'materials' },
+  brush: { id: 'brush', symbol: '🖌️', name: 'Brush', isBase: false, category: 'materials' },
+  strings: { id: 'strings', symbol: '🎸', name: 'Strings', isBase: false, category: 'materials' },
+  craftsmanship: { id: 'craftsmanship', symbol: '👨‍🔧', name: 'Craftsmanship', isBase: false, category: 'materials' },
+  treasure: { id: 'treasure', symbol: '💰', name: 'Treasure', isBase: false, category: 'materials' },
+  jeweler: { id: 'jeweler', symbol: '💎', name: 'Jeweler', isBase: false, category: 'materials' },
+  soldiers: { id: 'soldiers', symbol: '💂', name: 'Soldiers', isBase: false, category: 'materials' },
+  cave: { id: 'cave', symbol: '🕳️', name: 'Cave', isBase: false, category: 'materials' },
+  ashes: { id: 'ashes', symbol: '🔥', name: 'Ashes', isBase: false, category: 'materials' },
+  rebirth: { id: 'rebirth', symbol: '🔄', name: 'Rebirth', isBase: false, category: 'materials' },
+  inspiration: { id: 'inspiration', symbol: '💡', name: 'Inspiration', isBase: false, category: 'materials' },
+  knife: { id: 'knife', symbol: '🔪', name: 'Knife', isBase: false, category: 'materials' },
+  patience: { id: 'patience', symbol: '⏳', name: 'Patience', isBase: false, category: 'materials' },
+  communication: { id: 'communication', symbol: '💬', name: 'Communication', isBase: false, category: 'materials' },
+  creativity: { id: 'creativity', symbol: '🎨', name: 'Creativity', isBase: false, category: 'materials' },
+  compassion: { id: 'compassion', symbol: '❤️', name: 'Compassion', isBase: false, category: 'materials' },
+  medicine: { id: 'medicine', symbol: '💊', name: 'Medicine', isBase: false, category: 'materials' },
+  training: { id: 'training', symbol: '🏋️', name: 'Training', isBase: false, category: 'materials' },
+  knowledge: { id: 'knowledge', symbol: '📚', name: 'Knowledge', isBase: false, category: 'materials' },
+  learning: { id: 'learning', symbol: '🧠', name: 'Learning', isBase: false, category: 'materials' },
+  data: { id: 'data', symbol: '📊', name: 'Data', isBase: false, category: 'materials' },
+  brain: { id: 'brain', symbol: '🧠', name: 'Brain', isBase: false, category: 'materials' },
+  aerodynamics: { id: 'aerodynamics', symbol: '✈️', name: 'Aerodynamics', isBase: false, category: 'materials' },
+  lights: { id: 'lights', symbol: '💡', name: 'Lights', isBase: false, category: 'materials' },
+  siren: { id: 'siren', symbol: '🚨', name: 'Siren', isBase: false, category: 'materials' },
+  taxi_sign: { id: 'taxi_sign', symbol: '🚕', name: 'Taxi Sign', isBase: false, category: 'materials' },
+  meter: { id: 'meter', symbol: '📏', name: 'Meter', isBase: false, category: 'materials' },
+  big_wheels: { id: 'big_wheels', symbol: '🛞🛞', name: 'Big Wheels', isBase: false, category: 'materials' },
+  farm: { id: 'farm', symbol: '🚜', name: 'Farm', isBase: false, category: 'materials' },
+  mechanic: { id: 'mechanic', symbol: '👨‍🔧', name: 'Mechanic', isBase: false, category: 'materials' },
+  light: { id: 'light', symbol: '💡', name: 'Light', isBase: false, category: 'materials' },
+  red: { id: 'red', symbol: '🔴', name: 'Red', isBase: false, category: 'materials' },
+  yellow: { id: 'yellow', symbol: '🟡', name: 'Yellow', isBase: false, category: 'materials' },
+  green: { id: 'green', symbol: '🟢', name: 'Green', isBase: false, category: 'materials' },
+  space: { id: 'space', symbol: '🪐', name: 'Space', isBase: false, category: 'materials' },
+  lines: { id: 'lines', symbol: '📏', name: 'Lines', isBase: false, category: 'materials' },
+  sign: { id: 'sign', symbol: '🪧', name: 'Sign', isBase: false, category: 'materials' },
+  workers: { id: 'workers', symbol: '👷', name: 'Workers', isBase: false, category: 'materials' },
+  crane: { id: 'crane', symbol: '🏗️', name: 'Crane', isBase: false, category: 'materials' },
+  competition: { id: 'competition', symbol: '🏆', name: 'Competition', isBase: false, category: 'materials' },
+  ball: { id: 'ball', symbol: '⚽', name: 'Ball', isBase: false, category: 'materials' },
+  field: { id: 'field', symbol: '🏟️', name: 'Field', isBase: false, category: 'materials' },
+  court: { id: 'court', symbol: '🏀', name: 'Court', isBase: false, category: 'materials' },
+  hoop: { id: 'hoop', symbol: '🏀', name: 'Hoop', isBase: false, category: 'materials' },
+  goals: { id: 'goals', symbol: '🥅', name: 'Goals', isBase: false, category: 'materials' },
+  players: { id: 'players', symbol: '👥', name: 'Players', isBase: false, category: 'materials' },
+  cars: { id: 'cars', symbol: '🚗🚗', name: 'Cars', isBase: false, category: 'materials' },
+  badge: { id: 'badge', symbol: '👮', name: 'Badge', isBase: false, category: 'materials' },
+  driver: { id: 'driver', symbol: '👨‍✈️', name: 'Driver', isBase: false, category: 'materials' },
+  science: { id: 'science', symbol: '🔬', name: 'Science', isBase: false, category: 'materials' },
+  spacesuit: { id: 'spacesuit', symbol: '👨‍🚀', name: 'Spacesuit', isBase: false, category: 'materials' },
+  motor: { id: 'motor', symbol: '⚙️', name: 'Motor', isBase: false, category: 'materials' },
   
-  // ===== ANIMALS =====
-  cat: { id: 'cat', symbol: '🐱', name: 'Cat', isBase: true, category: 'animals' },
-  dog: { id: 'dog', symbol: '🐶', name: 'Dog', isBase: true, category: 'animals' },
+  // ===== ANIMALS (for fantasy pack) =====
   lion: { id: 'lion', symbol: '🦁', name: 'Lion', isBase: false, category: 'animals' },
-  fox: { id: 'fox', symbol: '🦊', name: 'Fox', isBase: false, category: 'animals' },
-  bear: { id: 'bear', symbol: '🐻', name: 'Bear', isBase: false, category: 'animals' },
-  elephant: { id: 'elephant', symbol: '🐘', name: 'Elephant', isBase: false, category: 'animals' },
-  horse: { id: 'horse', symbol: '🐴', name: 'Horse', isBase: true, category: 'animals' },
-  rabbit: { id: 'rabbit', symbol: '🐰', name: 'Rabbit', isBase: true, category: 'animals' },
-  eagle: { id: 'eagle', symbol: '🦅', name: 'Eagle', isBase: true, category: 'animals' },
+  eagle: { id: 'eagle', symbol: '🦅', name: 'Eagle', isBase: false, category: 'animals' },
+  horse: { id: 'horse', symbol: '🐴', name: 'Horse', isBase: false, category: 'animals' },
   lizard: { id: 'lizard', symbol: '🦎', name: 'Lizard', isBase: true, category: 'animals' },
-  fish: { id: 'fish', symbol: '🐟', name: 'Fish', isBase: true, category: 'animals' },
   bird: { id: 'bird', symbol: '🐦', name: 'Bird', isBase: true, category: 'animals' },
-  worm: { id: 'worm', symbol: '🐛', name: 'Worm', isBase: true, category: 'animals' },
   bee: { id: 'bee', symbol: '🐝', name: 'Bee', isBase: true, category: 'animals' },
-  butterfly: { id: 'butterfly', symbol: '🦋', name: 'Butterfly', isBase: false, category: 'animals' },
-  spider: { id: 'spider', symbol: '🕷️', name: 'Spider', isBase: true, category: 'animals' },
-  ant: { id: 'ant', symbol: '🐜', name: 'Ant', isBase: true, category: 'animals' },
-  scorpion: { id: 'scorpion', symbol: '🦂', name: 'Scorpion', isBase: false, category: 'animals' },
-  snake: { id: 'snake', symbol: '🐍', name: 'Snake', isBase: true, category: 'animals' },
-  crocodile: { id: 'crocodile', symbol: '🐊', name: 'Crocodile', isBase: false, category: 'animals' },
-  whale: { id: 'whale', symbol: '🐋', name: 'Whale', isBase: false, category: 'animals' },
-  dolphin: { id: 'dolphin', symbol: '🐬', name: 'Dolphin', isBase: false, category: 'animals' },
-  penguin: { id: 'penguin', symbol: '🐧', name: 'Penguin', isBase: false, category: 'animals' },
-  panda: { id: 'panda', symbol: '🐼', name: 'Panda', isBase: false, category: 'animals' },
-  koala: { id: 'koala', symbol: '🐨', name: 'Koala', isBase: false, category: 'animals' },
-  owl: { id: 'owl', symbol: '🦉', name: 'Owl', isBase: false, category: 'animals' },
-  peacock: { id: 'peacock', symbol: '🦚', name: 'Peacock', isBase: false, category: 'animals' },
-  flamingo: { id: 'flamingo', symbol: '🦩', name: 'Flamingo', isBase: false, category: 'animals' },
+  
+  // ===== VEHICLES & AUTOMOTIVE =====
+  car: { id: 'car', symbol: '🚗', name: 'Car', isBase: false, category: 'vehicles' },
+  truck: { id: 'truck', symbol: '🚚', name: 'Truck', isBase: false, category: 'vehicles' },
+  bus: { id: 'bus', symbol: '🚌', name: 'Bus', isBase: false, category: 'vehicles' },
+  motorcycle: { id: 'motorcycle', symbol: '🏍️', name: 'Motorcycle', isBase: false, category: 'vehicles' },
+  bicycle: { id: 'bicycle', symbol: '🚲', name: 'Bicycle', isBase: false, category: 'vehicles' },
+  scooter: { id: 'scooter', symbol: '🛵', name: 'Scooter', isBase: false, category: 'vehicles' },
+  taxi: { id: 'taxi', symbol: '🚕', name: 'Taxi', isBase: false, category: 'vehicles' },
+  ambulance: { id: 'ambulance', symbol: '🚑', name: 'Ambulance', isBase: false, category: 'vehicles' },
+  fire_engine: { id: 'fire_engine', symbol: '🚒', name: 'Fire Engine', isBase: false, category: 'vehicles' },
+  police_car: { id: 'police_car', symbol: '🚓', name: 'Police Car', isBase: false, category: 'vehicles' },
+  racing_car: { id: 'racing_car', symbol: '🏎️', name: 'Racing Car', isBase: false, category: 'vehicles' },
+  tractor: { id: 'tractor', symbol: '🚜', name: 'Tractor', isBase: false, category: 'vehicles' },
+  construction_vehicle: { id: 'construction_vehicle', symbol: '🚧', name: 'Construction Vehicle', isBase: false, category: 'vehicles' },
+  forklift: { id: 'forklift', symbol: '🛻', name: 'Forklift', isBase: false, category: 'vehicles' },
+  tank: { id: 'tank', symbol: '🇹', name: 'Tank', isBase: false, category: 'vehicles' },
+  engine: { id: 'engine', symbol: '⚙️🔥', name: 'Engine', isBase: false, category: 'vehicles' },
+  wheel: { id: 'wheel', symbol: '🛞', name: 'Wheel', isBase: true, category: 'vehicles' },
+  battery: { id: 'battery', symbol: '🔋', name: 'Battery', isBase: true, category: 'vehicles' },
+  fuel: { id: 'fuel', symbol: '⛽', name: 'Fuel', isBase: true, category: 'vehicles' },
+  garage: { id: 'garage', symbol: '🏠🚗', name: 'Garage', isBase: false, category: 'vehicles' },
+  traffic_light: { id: 'traffic_light', symbol: '🚦', name: 'Traffic Light', isBase: false, category: 'vehicles' },
+  parking: { id: 'parking', symbol: '🅿️', name: 'Parking', isBase: false, category: 'vehicles' },
+  turbo: { id: 'turbo', symbol: '💨⚙️', name: 'Turbo', isBase: false, category: 'vehicles' },
+  pedal: { id: 'pedal', symbol: '🚲👣', name: 'Pedal', isBase: false, category: 'vehicles' },
+  handlebar: { id: 'handlebar', symbol: '🚲🤲', name: 'Handlebar', isBase: false, category: 'vehicles' },
   
   // ===== FOOD =====
   bread: { id: 'bread', symbol: '🍞', name: 'Bread', isBase: false, category: 'food' },
@@ -103,7 +180,7 @@ export const EMOJIS: Record<string, {
   milk: { id: 'milk', symbol: '🥛', name: 'Milk', isBase: true, category: 'food' },
   honey: { id: 'honey', symbol: '🍯', name: 'Honey', isBase: false, category: 'food' },
   wheat: { id: 'wheat', symbol: '🌾', name: 'Wheat', isBase: false, category: 'food' },
-  flour: { id: 'flour', symbol: '🫓', name: 'Flour', isBase: false, category: 'food' },
+  flour: { id: 'flour', symbol: '🌾🍞', name: 'Flour', isBase: false, category: 'food' },
   sugar: { id: 'sugar', symbol: '🍬', name: 'Sugar', isBase: false, category: 'food' },
   chocolate: { id: 'chocolate', symbol: '🍫', name: 'Chocolate', isBase: false, category: 'food' },
   coffee: { id: 'coffee', symbol: '☕', name: 'Coffee', isBase: false, category: 'food' },
@@ -136,6 +213,7 @@ export const EMOJIS: Record<string, {
   unicorn: { id: 'unicorn', symbol: '🦄', name: 'Unicorn', isBase: false, category: 'fantasy' },
   dragon: { id: 'dragon', symbol: '🐲', name: 'Dragon', isBase: false, category: 'fantasy' },
   crown: { id: 'crown', symbol: '👑', name: 'Crown', isBase: false, category: 'fantasy' },
+  corn: { id: 'corn', symbol: '🌽', name: 'Corn', isBase: false, category: 'fantasy' },
   wizard: { id: 'wizard', symbol: '🧙', name: 'Wizard', isBase: false, category: 'fantasy' },
   castle: { id: 'castle', symbol: '🏰', name: 'Castle', isBase: false, category: 'fantasy' },
   gem: { id: 'gem', symbol: '💎', name: 'Gem', isBase: false, category: 'fantasy' },
@@ -166,23 +244,24 @@ export const EMOJIS: Record<string, {
   scientist: { id: 'scientist', symbol: '👨‍🔬', name: 'Scientist', isBase: false, category: 'people' },
   musician: { id: 'musician', symbol: '👨‍🎤', name: 'Musician', isBase: false, category: 'people' },
   athlete: { id: 'athlete', symbol: '🏃', name: 'Athlete', isBase: false, category: 'people' },
+  human: { id: 'human', symbol: '👤', name: 'Human', isBase: true, category: 'people' },
   
   // ===== TECHNOLOGY =====
   computer: { id: 'computer', symbol: '💻', name: 'Computer', isBase: false, category: 'technology' },
   phone: { id: 'phone', symbol: '📱', name: 'Phone', isBase: false, category: 'technology' },
   robot: { id: 'robot', symbol: '🤖', name: 'Robot', isBase: false, category: 'technology' },
   ai: { id: 'ai', symbol: '🧠💻', name: 'AI', isBase: false, category: 'technology' },
-  chip: { id: 'chip', symbol: '💾', name: 'Computer Chip', isBase: false, category: 'technology' },
   internet: { id: 'internet', symbol: '🌐', name: 'Internet', isBase: false, category: 'technology' },
   drone: { id: 'drone', symbol: '🚁', name: 'Drone', isBase: false, category: 'technology' },
   vr: { id: 'vr', symbol: '🥽', name: 'VR Headset', isBase: false, category: 'technology' },
+  silicon: { id: 'silicon', symbol: 'Si', name: 'Silicon', isBase: true, category: 'technology' },
+  screen: { id: 'screen', symbol: '🖥️', name: 'Screen', isBase: true, category: 'technology' },
+  floppy_disk: { id: 'floppy_disk', symbol: '💾', name: 'Floppy Disk', isBase: false, category: 'technology' },
   
   // ===== TRANSPORTATION =====
-  car: { id: 'car', symbol: '🚗', name: 'Car', isBase: false, category: 'transport' },
-  train: { id: 'train', symbol: '🚂', name: 'Train', isBase: false, category: 'transport' },
   airplane: { id: 'airplane', symbol: '✈️', name: 'Airplane', isBase: false, category: 'transport' },
+  train: { id: 'train', symbol: '🚂', name: 'Train', isBase: false, category: 'transport' },
   boat: { id: 'boat', symbol: '🚤', name: 'Boat', isBase: false, category: 'transport' },
-  bicycle: { id: 'bicycle', symbol: '🚲', name: 'Bicycle', isBase: false, category: 'transport' },
   helicopter: { id: 'helicopter', symbol: '🚁', name: 'Helicopter', isBase: false, category: 'transport' },
   
   // ===== BUILDINGS & STRUCTURES =====
@@ -192,6 +271,7 @@ export const EMOJIS: Record<string, {
   pyramid: { id: 'pyramid', symbol: '🗿', name: 'Pyramid', isBase: false, category: 'buildings' },
   statue: { id: 'statue', symbol: '🗽', name: 'Statue', isBase: false, category: 'buildings' },
   windmill: { id: 'windmill', symbol: '🏚️', name: 'Windmill', isBase: false, category: 'buildings' },
+  steel: { id: 'steel', symbol: '🏗️', name: 'Steel', isBase: true, category: 'buildings' },
   
   // ===== MUSIC & ARTS =====
   guitar: { id: 'guitar', symbol: '🎸', name: 'Guitar', isBase: false, category: 'music' },
@@ -200,6 +280,8 @@ export const EMOJIS: Record<string, {
   palette: { id: 'palette', symbol: '🎨', name: 'Art Palette', isBase: false, category: 'arts' },
   camera: { id: 'camera', symbol: '📷', name: 'Camera', isBase: false, category: 'arts' },
   movie: { id: 'movie', symbol: '🎬', name: 'Movie', isBase: false, category: 'arts' },
+  music: { id: 'music', symbol: '🎵', name: 'Music', isBase: false, category: 'music' },
+  art: { id: 'art', symbol: '🎨', name: 'Art', isBase: false, category: 'arts' },
   
   // ===== SPORTS =====
   football: { id: 'football', symbol: '⚽', name: 'Football', isBase: false, category: 'sports' },
@@ -207,6 +289,11 @@ export const EMOJIS: Record<string, {
   tennis: { id: 'tennis', symbol: '🎾', name: 'Tennis', isBase: false, category: 'sports' },
   trophy: { id: 'trophy', symbol: '🏆', name: 'Trophy', isBase: false, category: 'sports' },
   medal: { id: 'medal', symbol: '🏅', name: 'Medal', isBase: false, category: 'sports' },
+  
+  // ===== MISCELLANEOUS =====
+  smartphone: { id: 'smartphone', symbol: '📱', name: 'Smartphone', isBase: false, category: 'technology' },
+  spell: { id: 'spell', symbol: '✨', name: 'Spell', isBase: false, category: 'fantasy' },
+  rock: { id: 'rock', symbol: '🪨', name: 'Rock', isBase: false, category: 'elements' },
 };
 
 type Combination = {
@@ -246,9 +333,9 @@ export const COMBINATIONS: Combination[] = [
   },
   {
     id: 'fire_air_lightning',
-    ingredients: ['fire', 'air'],
+    ingredients: ['cloud', 'air'],
     result: 'lightning',
-    description: 'Fire and Air create Lightning',
+    description: 'Cloud and Air create Lightning',
     category: 'weather',
     complexity: 1
   },
@@ -372,7 +459,7 @@ export const COMBINATIONS: Combination[] = [
   },
   {
     id: 'earth_fire_brick',
-    ingredients: ['earth', 'fire'],
+    ingredients: ['earth', 'fire', 'water'],
     result: 'brick',
     description: 'Earth baked with Fire makes Brick',
     category: 'materials',
@@ -387,10 +474,10 @@ export const COMBINATIONS: Combination[] = [
     complexity: 3
   },
   {
-    id: 'metal_plastic_chip',
-    ingredients: ['metal', 'plastic', 'energy'],
-    result: 'chip',
-    description: 'Metal, Plastic, and Energy make Computer Chip',
+    id: 'floppy_disk_computer',
+    ingredients: ['metal', 'plastic', 'silicon'],
+    result: 'floppy_disk',
+    description: 'Metal, Plastic, and Silicon make Computer Chip',
     category: 'technology',
     complexity: 4
   },
@@ -461,46 +548,166 @@ export const COMBINATIONS: Combination[] = [
     complexity: 5
   },
   
-  // ===== ANIMALS & EVOLUTION (2-4 ingredients) =====
+  // ===== VEHICLES & AUTOMOTIVE (3-5 ingredients) =====
   {
-    id: 'cat_cat_lion',
-    ingredients: ['cat', 'cat', 'wilderness'],
-    result: 'lion',
-    description: 'Two Cats in the wild create a Lion',
-    category: 'animals',
+    id: 'basic_car_assembly',
+    ingredients: ['metal', 'wheel', 'engine', 'fuel'],
+    result: 'car',
+    description: 'Metal chassis with Wheels, Engine, and Fuel makes a Car',
+    category: 'vehicles',
     complexity: 3
   },
   {
-    id: 'dog_rabbit_fox',
-    ingredients: ['dog', 'rabbit'],
-    result: 'fox',
-    description: 'Dog chasing Rabbit finds a Fox',
-    category: 'animals',
+    id: 'truck_assembly',
+    ingredients: ['car', 'metal', 'metal', 'cargo'],
+    result: 'truck',
+    description: 'Car reinforced with extra Metal and Cargo space makes a Truck',
+    category: 'vehicles',
+    complexity: 4
+  },
+  {
+    id: 'bus_assembly',
+    ingredients: ['car', 'metal', 'seats', 'people'],
+    result: 'bus',
+    description: 'Large Car with Seats for many People makes a Bus',
+    category: 'vehicles',
+    complexity: 4
+  },
+  {
+    id: 'motorcycle_creation',
+    ingredients: ['metal', 'wheel', 'engine', 'handlebar'],
+    result: 'motorcycle',
+    description: 'Metal frame with Wheels, Engine, and handlebar makes a Motorcycle',
+    category: 'vehicles',
+    complexity: 3
+  },
+  {
+    id: 'bicycle_creation',
+    ingredients: ['metal', 'wheel', 'handlebar', 'pedal'],
+    result: 'bicycle',
+    description: 'Metal frame with Wheels makes a Bicycle',
+    category: 'vehicles',
     complexity: 2
   },
   {
-    id: 'bird_worm_full_bird',
-    ingredients: ['bird', 'worm'],
-    result: 'bird',
-    description: 'Bird eats Worm (stays Bird but happy)',
-    category: 'animals',
-    complexity: 1
-  },
-  {
-    id: 'fish_fish_shark',
-    ingredients: ['fish', 'fish', 'ocean'],
-    result: 'shark',
-    description: 'Two Fish in Ocean attract a Shark',
-    category: 'animals',
+    id: 'scooter_creation',
+    ingredients: ['bicycle', 'engine', 'fuel'],
+    result: 'scooter',
+    description: 'Bicycle with small Engine and Fuel makes a Scooter',
+    category: 'vehicles',
     complexity: 3
   },
   {
-    id: 'caterpillar_butterfly',
-    ingredients: ['worm', 'flower', 'sun'],
-    result: 'butterfly',
-    description: 'Worm on Flower in Sun becomes Butterfly',
-    category: 'animals',
+    id: 'engine_manufacturing',
+    ingredients: ['metal', 'fire', 'energy', 'oil'],
+    result: 'engine',
+    description: 'Metal parts with Fire, Energy, and Oil lubrication makes an Engine',
+    category: 'vehicles',
+    complexity: 4
+  },
+  {
+    id: 'tire_manufacturing',
+    ingredients: ['rubber', 'metal', 'air'],
+    result: 'wheel',
+    description: 'Rubber molded around Metal rim with Air makes a Wheel',
+    category: 'vehicles',
+    complexity: 2
+  },
+  {
+    id: 'battery_production',
+    ingredients: ['metal', 'acid', 'energy', 'plastic'],
+    result: 'battery',
+    description: 'Metal, Acid, Energy, and Plastic casing makes a Battery',
+    category: 'vehicles',
     complexity: 3
+  },
+  {
+    id: 'fuel_production',
+    ingredients: ['oil', 'fire', 'chemistry'],
+    result: 'fuel',
+    description: 'Oil refined with Fire through Chemistry makes Fuel',
+    category: 'vehicles',
+    complexity: 4
+  },
+  {
+    id: 'electric_car',
+    ingredients: ['car', 'battery', 'electricity', 'motor'],
+    result: 'car',
+    description: 'Car with Battery, Electricity, and Electric Motor makes Electric Car',
+    category: 'vehicles',
+    complexity: 4
+  },
+  {
+    id: 'racing_car_creation',
+    ingredients: ['car', 'metal', 'turbo'],
+    result: 'racing_car',
+    description: 'Car with powerful Engine and Aerodynamics makes Racing Car',
+    category: 'vehicles',
+    complexity: 5
+  },
+  {
+    id: 'emergency_vehicle',
+    ingredients: ['car', 'lights', 'siren', 'medical'],
+    result: 'ambulance',
+    description: 'Car with Lights, Siren, and Medical equipment makes Ambulance',
+    category: 'vehicles',
+    complexity: 4
+  },
+  {
+    id: 'fire_truck',
+    ingredients: ['truck', 'water', 'ladder', 'lights'],
+    result: 'fire_engine',
+    description: 'Truck with Water, Ladder, and Lights makes Fire Engine',
+    category: 'vehicles',
+    complexity: 4
+  },
+  {
+    id: 'police_car',
+    ingredients: ['car', 'lights', 'siren', 'badge'],
+    result: 'police_car',
+    description: 'Car with Lights, Siren, and Police Badge makes Police Car',
+    category: 'vehicles',
+    complexity: 3
+  },
+  {
+    id: 'taxi_service',
+    ingredients: ['car', 'taxi_sign', 'meter', 'driver'],
+    result: 'taxi',
+    description: 'Car with Taxi Sign, Meter, and Driver makes Taxi',
+    category: 'vehicles',
+    complexity: 3
+  },
+  {
+    id: 'tractor_creation',
+    ingredients: ['car', 'big_wheels', 'plow', 'farm'],
+    result: 'tractor',
+    description: 'Car with Big Wheels and Plow for Farm makes Tractor',
+    category: 'vehicles',
+    complexity: 4
+  },
+  {
+    id: 'garage_building',
+    ingredients: ['house', 'car', 'tools', 'mechanic'],
+    result: 'garage',
+    description: 'House for Cars with Tools and Mechanic makes Garage',
+    category: 'vehicles',
+    complexity: 3
+  },
+  {
+    id: 'traffic_control',
+    ingredients: ['light', 'red', 'yellow', 'green'],
+    result: 'traffic_light',
+    description: 'Light with Red, Yellow, and Green signals makes Traffic Light',
+    category: 'vehicles',
+    complexity: 2
+  },
+  {
+    id: 'parking_area',
+    ingredients: ['space', 'lines', 'sign', 'cars'],
+    result: 'parking',
+    description: 'Space with Lines, Signs, and Cars makes Parking Area',
+    category: 'vehicles',
+    complexity: 2
   },
   
   // ===== COSMIC CREATIONS (3-5 ingredients) =====
@@ -522,7 +729,7 @@ export const COMBINATIONS: Combination[] = [
   },
   {
     id: 'planet_formation',
-    ingredients: ['star', 'rock', 'rock', 'gas'],
+    ingredients: ['star', 'rock', 'gas'],
     result: 'planet',
     description: 'Rocks and Gas orbiting a Star form a Planet',
     category: 'cosmic',
@@ -530,7 +737,7 @@ export const COMBINATIONS: Combination[] = [
   },
   {
     id: 'rocket_science',
-    ingredients: ['metal', 'energy', 'fuel', 'science'],
+    ingredients: ['metal', 'fuel', 'engine'],
     result: 'rocket',
     description: 'Metal, Energy, Fuel, and Science make a Rocket',
     category: 'cosmic',
@@ -548,9 +755,9 @@ export const COMBINATIONS: Combination[] = [
   // ===== FANTASY & MAGIC (3-5 ingredients) =====
   {
     id: 'horse_rainbow_unicorn',
-    ingredients: ['horse', 'rainbow', 'magic'],
+    ingredients: ['horse', 'rainbow', 'corn'],
     result: 'unicorn',
-    description: 'Horse touched by Rainbow with Magic becomes Unicorn',
+    description: 'Horse touched by Rainbow with corn becomes Unicorn',
     category: 'fantasy',
     complexity: 3
   },
@@ -622,9 +829,9 @@ export const COMBINATIONS: Combination[] = [
   // ===== TECHNOLOGY & INNOVATION (4-5 ingredients) =====
   {
     id: 'computer_assembly',
-    ingredients: ['chip', 'plastic', 'metal', 'energy', 'screen'],
+    ingredients: ['plastic', 'silicon', 'screen', 'metal'],
     result: 'computer',
-    description: 'Chip, Plastic, Metal, Energy, and Screen make Computer',
+    description: 'Silicon, Plastic, Metal, Energy, and Screen make Computer',
     category: 'technology',
     complexity: 5
   },
@@ -638,9 +845,9 @@ export const COMBINATIONS: Combination[] = [
   },
   {
     id: 'robot_building',
-    ingredients: ['metal', 'chip', 'energy', 'ai', 'tools'],
+    ingredients: ['metal', 'silicon', 'tools'],
     result: 'robot',
-    description: 'Metal, Chip, Energy, AI, and Tools build Robot',
+    description: 'Metal, Silicon, Energy, AI, and Tools build Robot',
     category: 'technology',
     complexity: 5
   },
@@ -654,14 +861,6 @@ export const COMBINATIONS: Combination[] = [
   },
   
   // ===== TRANSPORTATION (3-5 ingredients) =====
-  {
-    id: 'car_manufacturing',
-    ingredients: ['metal', 'rubber', 'engine', 'wheels'],
-    result: 'car',
-    description: 'Metal, Rubber, Engine, and Wheels make Car',
-    category: 'transport',
-    complexity: 4
-  },
   {
     id: 'airplane_construction',
     ingredients: ['metal', 'wings', 'engine', 'cockpit'],
@@ -677,6 +876,24 @@ export const COMBINATIONS: Combination[] = [
     description: 'Wood, Sail, Rudder, and Oars make Boat',
     category: 'transport',
     complexity: 3
+  },
+
+  //Buildings & Structures (3-5 ingredients)
+  {
+    id: 'skyscraper_construction',
+    ingredients: ['steel', 'glass', 'concrete', 'crane'],
+    result: 'skyscraper',
+    description: 'Steel, Glass, Concrete, and Elevator build Skyscraper',
+    category: 'buildings',
+    complexity: 5
+  },
+  {
+    id: 'bridge_construction',
+    ingredients: ['steel', 'concrete', 'cables', 'foundation'],
+    result: 'bridge',
+    description: 'Steel, Concrete, Cables, and Foundation build Bridge',
+    category: 'buildings',
+    complexity: 4
   },
   
   // ===== SPORTS & GAMES (2-4 ingredients) =====
@@ -854,7 +1071,7 @@ export const LEVELS: Level[] = [
     packId: 'materials',
     order: 1,
     targetEmojiId: 'paper',
-    availableEmojiIds: ['tree', 'water', 'fire', 'earth', 'plant', 'metal'],
+    availableEmojiIds: ['tree', 'water', 'fire', 'earth', 'plant', 'wood'],
     maxHints: 2,
     requiredSteps: 3,
     baseScore: 220,
@@ -875,116 +1092,131 @@ export const LEVELS: Level[] = [
     isLocked: true,
     dependencies: ['level_7'],
     difficulty: 'medium',
-    maxIngredients: 2
+    maxIngredients: 3
   },
   
-  // ===== ANIMALS PACK =====
+  // ===== VEHICLES PACK =====
   {
     id: 'level_9',
-    packId: 'animals',
+    packId: 'vehicles',
     order: 1,
-    targetEmojiId: 'lion',
-    availableEmojiIds: ['cat', 'cat', 'dog', 'rabbit', 'bird', 'fish', 'worm'],
+    targetEmojiId: 'car',
+    availableEmojiIds: ['metal', 'wheel', 'engine', 'fuel', 'rubber', 'plastic'],
     maxHints: 2,
-    requiredSteps: 1,
-    baseScore: 200,
+    requiredSteps: 3,
+    baseScore: 220,
     isLocked: true,
     dependencies: ['level_8'],
+    tutorialText: 'Combine materials to build your first vehicle!',
     difficulty: 'medium',
-    maxIngredients: 2
+    maxIngredients: 4
   },
   {
     id: 'level_10',
-    packId: 'animals',
+    packId: 'vehicles',
     order: 2,
-    targetEmojiId: 'dragon',
-    availableEmojiIds: ['lizard', 'fire', 'earth', 'air', 'water', 'bird', 'fish', 'cat'],
+    targetEmojiId: 'motorcycle',
+    availableEmojiIds: ['metal', 'wheel', 'engine', 'fuel', 'rubber', 'handlebar'],
     maxHints: 2,
-    requiredSteps: 1,
-    baseScore: 220,
+    requiredSteps: 3,
+    baseScore: 240,
     isLocked: true,
     dependencies: ['level_9'],
     difficulty: 'hard',
-    maxIngredients: 2
+    maxIngredients: 4
   },
-  
-  // ===== FOOD PACK =====
   {
     id: 'level_11',
-    packId: 'food',
-    order: 1,
-    targetEmojiId: 'bread',
-    availableEmojiIds: ['wheat', 'water', 'fire', 'earth', 'stone'],
-    maxHints: 2,
+    packId: 'vehicles',
+    order: 3,
+    targetEmojiId: 'racing_car',
+    availableEmojiIds: ['car', 'pedal', 'fuel', 'metal', 'engine', 'turbo'],
+    maxHints: 1,
     requiredSteps: 3,
-    baseScore: 230,
+    baseScore: 260,
     isLocked: true,
     dependencies: ['level_10'],
     difficulty: 'hard',
     maxIngredients: 3
   },
+  
+  // ===== FOOD PACK =====
   {
     id: 'level_12',
+    packId: 'food',
+    order: 1,
+    targetEmojiId: 'bread',
+    availableEmojiIds: ['wheat', 'water', 'fire', 'earth', 'flour'],
+    maxHints: 2,
+    requiredSteps: 3,
+    baseScore: 230,
+    isLocked: true,
+    dependencies: ['level_11'],
+    difficulty: 'hard',
+    maxIngredients: 3
+  },
+  {
+    id: 'level_13',
     packId: 'food',
     order: 2,
     targetEmojiId: 'birthday_cake',
     availableEmojiIds: ['egg', 'milk', 'cake', 'candle', 'bread', 'cheese', 'fruit', 'honey'],
-    maxHints: 2,
-    requiredSteps: 4,
+    maxHints: 1,
+    requiredSteps: 3,
     baseScore: 250,
     isLocked: true,
-    dependencies: ['level_11'],
+    dependencies: ['level_12'],
     difficulty: 'hard',
-    maxIngredients: 4
+    maxIngredients: 3
   },
   
   // ===== COSMIC PACK =====
   {
-    id: 'level_13',
+    id: 'level_14',
     packId: 'cosmic',
     order: 1,
     targetEmojiId: 'planet',
-    availableEmojiIds: ['star', 'earth', 'stone', 'fire', 'air', 'water'],
+    availableEmojiIds: ['star', 'earth', 'stone', 'fire', 'air', 'water', 'gas'],
     maxHints: 1,
     requiredSteps: 3,
     baseScore: 280,
     isLocked: true,
-    dependencies: ['level_12'],
+    dependencies: ['level_13'],
     difficulty: 'hard',
     maxIngredients: 4
   },
   {
-    id: 'level_14',
+    id: 'level_15',
     packId: 'cosmic',
     order: 2,
     targetEmojiId: 'rocket',
-    availableEmojiIds: ['metal', 'fire', 'energy', 'science', 'air'],
+    availableEmojiIds: ['metal', 'fire', 'energy', 'engine', 'fuel', 'stone'],
     maxHints: 1,
     requiredSteps: 4,
     baseScore: 300,
     isLocked: true,
-    dependencies: ['level_13'],
+    dependencies: ['level_14'],
     difficulty: 'expert',
     maxIngredients: 4
   },
   
   // ===== FANTASY PACK =====
   {
-    id: 'level_15',
+    id: 'level_16',
     packId: 'fantasy',
     order: 1,
     targetEmojiId: 'unicorn',
-    availableEmojiIds: ['horse', 'water', 'sun', 'lion', 'eagle', 'crown', 'gem', 'wizard'],
+    availableEmojiIds: ['horse', 'rainbow', 'corn', 'crown', 'gem', 'wizard'],
     maxHints: 1,
     requiredSteps: 3,
     baseScore: 320,
     isLocked: true,
-    dependencies: ['level_14'],
+    dependencies: ['level_15'],
     difficulty: 'hard',
     maxIngredients: 3
   },
   {
-    id: 'level_16',
+    id: 'level_17',
     packId: 'fantasy',
     order: 2,
     targetEmojiId: 'griffin',
@@ -993,60 +1225,60 @@ export const LEVELS: Level[] = [
     requiredSteps: 2,
     baseScore: 340,
     isLocked: true,
-    dependencies: ['level_15'],
+    dependencies: ['level_16'],
     difficulty: 'expert',
     maxIngredients: 3
   },
   
   // ===== TECHNOLOGY PACK =====
   {
-    id: 'level_17',
+    id: 'level_18',
     packId: 'technology',
     order: 1,
     targetEmojiId: 'computer',
-    availableEmojiIds: ['metal', 'plastic', 'energy', 'chip', 'screen', 'science'],
+    availableEmojiIds: ['metal', 'plastic', 'stone', 'fire', 'silicon', 'screen', 'energy'],
     maxHints: 1,
     requiredSteps: 5,
     baseScore: 350,
     isLocked: true,
-    dependencies: ['level_16'],
+    dependencies: ['level_17'],
     difficulty: 'expert',
     maxIngredients: 5
   },
   {
-    id: 'level_18',
+    id: 'level_19',
     packId: 'technology',
     order: 2,
     targetEmojiId: 'robot',
-    availableEmojiIds: ['metal', 'chip', 'energy', 'ai', 'tools', 'science'],
+    availableEmojiIds: ['metal', 'fire', 'silicon', 'ai', 'tools', 'energy'],
     maxHints: 1,
     requiredSteps: 5,
     baseScore: 380,
     isLocked: true,
-    dependencies: ['level_17'],
+    dependencies: ['level_18'],
     difficulty: 'master',
     maxIngredients: 5
   },
   
   // ===== TRANSPORTATION PACK =====
   {
-    id: 'level_19',
+    id: 'level_20',
     packId: 'transport',
     order: 1,
-    targetEmojiId: 'car',
-    availableEmojiIds: ['metal', 'rubber', 'engine', 'wheels', 'fire', 'energy'],
+    targetEmojiId: 'airplane',
+    availableEmojiIds: ['metal', 'wings', 'engine', 'cockpit', 'fuel', 'air'],
     maxHints: 2,
     requiredSteps: 4,
     baseScore: 360,
     isLocked: true,
-    dependencies: ['level_18'],
+    dependencies: ['level_19'],
     difficulty: 'expert',
     maxIngredients: 4
   },
   
   // ===== BUILDINGS PACK =====
   {
-    id: 'level_20',
+    id: 'level_21',
     packId: 'buildings',
     order: 1,
     targetEmojiId: 'skyscraper',
@@ -1055,14 +1287,14 @@ export const LEVELS: Level[] = [
     requiredSteps: 5,
     baseScore: 400,
     isLocked: true,
-    dependencies: ['level_19'],
+    dependencies: ['level_20'],
     difficulty: 'master',
     maxIngredients: 5
   },
   
   // ===== MUSIC PACK =====
   {
-    id: 'level_21',
+    id: 'level_22',
     packId: 'music',
     order: 1,
     targetEmojiId: 'guitar',
@@ -1071,14 +1303,14 @@ export const LEVELS: Level[] = [
     requiredSteps: 4,
     baseScore: 370,
     isLocked: true,
-    dependencies: ['level_20'],
+    dependencies: ['level_21'],
     difficulty: 'expert',
     maxIngredients: 4
   },
   
   // ===== SPORTS PACK =====
   {
-    id: 'level_22',
+    id: 'level_23',
     packId: 'sports',
     order: 1,
     targetEmojiId: 'football',
@@ -1087,14 +1319,14 @@ export const LEVELS: Level[] = [
     requiredSteps: 4,
     baseScore: 350,
     isLocked: true,
-    dependencies: ['level_21'],
+    dependencies: ['level_22'],
     difficulty: 'expert',
     maxIngredients: 4
   },
   
   // ===== PEOPLE PACK =====
   {
-    id: 'level_23',
+    id: 'level_24',
     packId: 'people',
     order: 1,
     targetEmojiId: 'doctor',
@@ -1103,7 +1335,7 @@ export const LEVELS: Level[] = [
     requiredSteps: 5,
     baseScore: 420,
     isLocked: true,
-    dependencies: ['level_22'],
+    dependencies: ['level_23'],
     difficulty: 'master',
     maxIngredients: 5
   },
@@ -1155,14 +1387,14 @@ export const PACKS: Pack[] = [
     unlockRequirement: 'Complete Elements Pack'
   },
   {
-    id: 'animals',
-    name: 'Animals',
-    description: 'Create and evolve animals',
-    icon: '🐾',
+    id: 'vehicles',
+    name: 'Vehicles',
+    description: 'Build and customize cars and motorcycles',
+    icon: '🚗',
     isUnlocked: false,
-    levels: ['level_9', 'level_10'],
+    levels: ['level_9', 'level_10', 'level_11'],
     unlockCost: 18,
-    themeColor: '#FF9800',
+    themeColor: '#FF5722',
     unlockRequirement: 'Complete Materials Pack'
   },
   {
@@ -1171,10 +1403,10 @@ export const PACKS: Pack[] = [
     description: 'Cook delicious dishes and recipes',
     icon: '🍕',
     isUnlocked: false,
-    levels: ['level_11', 'level_12'],
+    levels: ['level_12', 'level_13'],
     unlockCost: 25,
     themeColor: '#E91E63',
-    unlockRequirement: 'Complete Animals Pack'
+    unlockRequirement: 'Complete Vehicles Pack'
   },
   {
     id: 'cosmic',
@@ -1182,7 +1414,7 @@ export const PACKS: Pack[] = [
     description: 'Explore space and celestial objects',
     icon: '🌌',
     isUnlocked: false,
-    levels: ['level_13', 'level_14'],
+    levels: ['level_14', 'level_15'],
     unlockCost: 30,
     themeColor: '#9C27B0',
     unlockRequirement: 'Complete Food Pack'
@@ -1193,7 +1425,7 @@ export const PACKS: Pack[] = [
     description: 'Magical creatures and enchanted items',
     icon: '✨',
     isUnlocked: false,
-    levels: ['level_15', 'level_16'],
+    levels: ['level_16', 'level_17'],
     unlockCost: 35,
     themeColor: '#FFEB3B',
     unlockRequirement: 'Complete Cosmic Pack'
@@ -1204,7 +1436,7 @@ export const PACKS: Pack[] = [
     description: 'Build modern technology and devices',
     icon: '🤖',
     isUnlocked: false,
-    levels: ['level_17', 'level_18'],
+    levels: ['level_18', 'level_19'],
     unlockCost: 40,
     themeColor: '#607D8B',
     unlockRequirement: 'Complete Fantasy Pack'
@@ -1212,10 +1444,10 @@ export const PACKS: Pack[] = [
   {
     id: 'transport',
     name: 'Transportation',
-    description: 'Create vehicles and transportation',
-    icon: '🚗',
+    description: 'Create aircraft and water vehicles',
+    icon: '✈️',
     isUnlocked: false,
-    levels: ['level_19'],
+    levels: ['level_20'],
     unlockCost: 45,
     themeColor: '#3F51B5',
     unlockRequirement: 'Complete Technology Pack'
@@ -1226,7 +1458,7 @@ export const PACKS: Pack[] = [
     description: 'Construct buildings and structures',
     icon: '🏢',
     isUnlocked: false,
-    levels: ['level_20'],
+    levels: ['level_21'],
     unlockCost: 50,
     themeColor: '#FF5722',
     unlockRequirement: 'Complete Transportation Pack'
@@ -1237,7 +1469,7 @@ export const PACKS: Pack[] = [
     description: 'Create musical instruments and art',
     icon: '🎵',
     isUnlocked: false,
-    levels: ['level_21'],
+    levels: ['level_22'],
     unlockCost: 55,
     themeColor: '#009688',
     unlockRequirement: 'Complete Buildings Pack'
@@ -1248,7 +1480,7 @@ export const PACKS: Pack[] = [
     description: 'Create sports equipment and games',
     icon: '⚽',
     isUnlocked: false,
-    levels: ['level_22'],
+    levels: ['level_23'],
     unlockCost: 60,
     themeColor: '#4CAF50',
     unlockRequirement: 'Complete Music & Arts Pack'
@@ -1259,7 +1491,7 @@ export const PACKS: Pack[] = [
     description: 'Develop people and their professions',
     icon: '👨‍⚕️',
     isUnlocked: false,
-    levels: ['level_23'],
+    levels: ['level_24'],
     unlockCost: 70,
     themeColor: '#FFC107',
     unlockRequirement: 'Complete Sports Pack'
